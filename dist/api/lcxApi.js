@@ -58,6 +58,11 @@ class LcxApi {
                     headers: {
                         accept: 'application/json',
                         'content-type': 'application/json;charset=UTF-8',
+                        // Public endpoint — must never carry credentials, even if the
+                        // shared instance's defaults ever regress (LCX-333). null
+                        // removes the header from the merged request in axios v1.
+                        'x-access-key': null,
+                        'x-access-sign': null,
                     },
                 });
                 return response.data;
@@ -92,6 +97,11 @@ class LcxApi {
                     headers: {
                         accept: 'application/json',
                         'content-type': 'application/json;charset=UTF-8',
+                        // Public endpoint — must never carry credentials, even if the
+                        // shared instance's defaults ever regress (LCX-333). null
+                        // removes the header from the merged request in axios v1.
+                        'x-access-key': null,
+                        'x-access-sign': null,
                     },
                 });
                 return response.data;
@@ -128,6 +138,11 @@ class LcxApi {
                     headers: {
                         accept: 'application/json',
                         'content-type': 'application/json;charset=UTF-8',
+                        // Public endpoint — must never carry credentials, even if the
+                        // shared instance's defaults ever regress (LCX-333). null
+                        // removes the header from the merged request in axios v1.
+                        'x-access-key': null,
+                        'x-access-sign': null,
                     },
                 });
                 return response.data;
@@ -155,6 +170,11 @@ class LcxApi {
                     headers: {
                         accept: 'application/json',
                         'content-type': 'application/json;charset=UTF-8',
+                        // Public endpoint — must never carry credentials, even if the
+                        // shared instance's defaults ever regress (LCX-333). null
+                        // removes the header from the merged request in axios v1.
+                        'x-access-key': null,
+                        'x-access-sign': null,
                     },
                 });
                 return response.data;
@@ -187,6 +207,11 @@ class LcxApi {
                     headers: {
                         accept: 'application/json',
                         'content-type': 'application/json;charset=UTF-8',
+                        // Public endpoint — must never carry credentials, even if the
+                        // shared instance's defaults ever regress (LCX-333). null
+                        // removes the header from the merged request in axios v1.
+                        'x-access-key': null,
+                        'x-access-sign': null,
                     },
                 });
                 return response.data;
@@ -217,6 +242,11 @@ class LcxApi {
                     headers: {
                         accept: 'application/json',
                         'content-type': 'application/json;charset=UTF-8',
+                        // Public endpoint — must never carry credentials, even if the
+                        // shared instance's defaults ever regress (LCX-333). null
+                        // removes the header from the merged request in axios v1.
+                        'x-access-key': null,
+                        'x-access-sign': null,
                     },
                 });
                 return response.data;
@@ -252,6 +282,11 @@ class LcxApi {
                     headers: {
                         accept: 'application/json',
                         'content-type': 'application/json;charset=UTF-8',
+                        // Public endpoint — must never carry credentials, even if the
+                        // shared instance's defaults ever regress (LCX-333). null
+                        // removes the header from the merged request in axios v1.
+                        'x-access-key': null,
+                        'x-access-sign': null,
                     },
                 });
                 return response.data;
